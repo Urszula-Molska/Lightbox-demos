@@ -32,6 +32,6 @@
   ],
   "devDependencies": {
     "rosid-handler-js": "^13.0.2",
-    "rosid-handler-sass": "^8.0.0"
+    "rosid-handler-sass": "^9.0.0"
   }
 }
